@@ -1386,5 +1386,8 @@ kbd {
 }
 @media(prefers-reduced-motion:reduce) {
  .initiative-action { transition:none; }
- .initiatives-page * { scroll-behavior:auto!important; }
+ html:has(body.initiatives-page), .initiatives-page, .initiatives-page * { scroll-behavior:auto!important; }
 }
+
+.initiative-legacy-links { margin: 0 0 14px; color: var(--text-muted); font-size: .9rem; }
+.initiative-legacy-links a { color: #62c6ff; text-decoration: underline; text-underline-offset: 3px; }

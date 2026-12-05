@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "updated": "2026-08-04",
+  "updated": "2026-12-05",
   "schema": {
     "required": [
       "id",
@@ -181,7 +181,7 @@
       "id": "digital-health-website",
       "type": "tool",
       "title": "Website Health",
-      "summary": "Generate a structured health report for any website \u2014 scoring messaging, discoverability, trust, and conversion readiness with a prioritised action plan.",
+      "summary": "Generate a structured health report for any website — scoring messaging, discoverability, trust, and conversion readiness with a prioritised action plan.",
       "status": "live",
       "featured": true,
       "updated": "2026-08-04",
@@ -1173,6 +1173,59 @@
       "domain": "Developer",
       "category": "Developer",
       "product": "ai"
+    },
+    {
+      "id": "project-panos-ai-engine",
+      "type": "project",
+      "title": "Panos AI Engine (PANOS-OS)",
+      "summary": "An independent AI engineering initiative focused on practical AI-powered software, intelligent automation workflows, and digital infrastructure for real-world technology and business needs.",
+      "status": "in-development",
+      "featured": true,
+      "updated": "2026-12-05",
+      "path": "/projects/#panos-ai-engine",
+      "tags": [
+        "artificial intelligence",
+        "AI engineering",
+        "software development",
+        "automation",
+        "digital infrastructure",
+        "PANOS-OS"
+      ],
+      "domain": "AI",
+      "category": "AI Engineering",
+      "product": "projects",
+      "links": {
+        "primary": "/projects/#panos-ai-engine",
+        "docs": "/ai/"
+      }
+    },
+    {
+      "id": "project-ai-growth-os",
+      "type": "project",
+      "title": "AI Growth OS",
+      "summary": "An AI-assisted business growth platform in development. Planned capabilities include website SEO audits, AI recommendations, content generation, customer management, Google Business Profile support, and automated monthly reporting.",
+      "status": "planned",
+      "featured": true,
+      "updated": "2026-12-05",
+      "path": "/projects/#ai-growth-os",
+      "tags": [
+        "AI",
+        "business software",
+        "SEO",
+        "digital growth",
+        "content generation",
+        "customer management",
+        "Google Business Profile",
+        "reporting"
+      ],
+      "domain": "Business",
+      "category": "Growth Platform",
+      "product": "projects",
+      "links": {
+        "primary": "/projects/#ai-growth-os",
+        "capability": "/capabilities/",
+        "related": "/services.html"
+      }
     }
   ]
 }

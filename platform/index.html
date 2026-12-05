@@ -25,7 +25,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 </head>
-<body>
+<body class="os-command-dashboard">
   <header class="site-header" role="banner" data-site-nav></header>
 
   <main class="container section platform-shell">
@@ -33,11 +33,23 @@
       <a href="/">Home</a><span>/</span><span aria-current="page">Platform Dashboard</span>
     </nav>
 
-    <header class="section-header section-header--start">
-      <p class="kicker">Panos Khan Platform</p>
-      <h1>Workspace Dashboard</h1>
-      <p class="lead">A desktop-style platform shell powered by one JSON registry and client-side state. Product URLs stay live, while discovery starts here.</p>
-    </header>
+    <section class="command-hero">
+      <div class="command-hero-copy">
+        <p class="command-eyebrow"><span></span> OS KHAN <b>·</b> COMMAND CENTER</p>
+        <h1>Technology<br><span>at a glance.</span></h1>
+        <p class="command-lead">Your central workspace for AI engineering, digital intelligence, research, tools and business growth initiatives.</p>
+        <div class="command-actions">
+          <a class="command-button command-button-primary" href="/projects/">Explore initiatives <span>→</span></a>
+          <a class="command-button" href="#global-search">Search workspace <span>⌕</span></a>
+        </div>
+      </div>
+      <div class="command-hero-visual" aria-hidden="true">
+        <div class="command-orbit orbit-a"></div><div class="command-orbit orbit-b"></div>
+        <div class="command-core"><span>PK</span><small>INTELLIGENCE</small></div>
+        <i class="command-node node-ai">AI</i><i class="command-node node-code">&lt;/&gt;</i><i class="command-node node-data">DATA</i>
+      </div>
+    </section>
+    <div class="command-subtitle"><span>WORKSPACE OVERVIEW</span><span>Live catalog · Browser-saved preferences</span></div>
 
     <div class="platform-layout">
       <aside class="card platform-sidebar" aria-label="Platform navigation">
@@ -78,7 +90,7 @@
           <div id="platformStats" class="workspace-stats mt-16"></div>
         </section>
 
-        <section id="workspace" class="workspace-grid mb-24" aria-label="Workspace widgets">
+        <section class="command-launch-grid mb-24" aria-label="Quick launch">\n          <a class="command-launch-card" href="/ai/"><span class="launch-icon">✳</span><span><strong>AI Workspace</strong><small>Tools and AI engineering</small></span><b>↗</b></a>\n          <a class="command-launch-card" href="/research/"><span class="launch-icon purple">⌁</span><span><strong>Research</strong><small>Ideas, analysis and frameworks</small></span><b>↗</b></a>\n          <a class="command-launch-card" href="/projects/"><span class="launch-icon green">▣</span><span><strong>Projects</strong><small>Technology initiatives</small></span><b>↗</b></a>\n          <a class="command-launch-card" href="/downloads/"><span class="launch-icon amber">⇩</span><span><strong>Downloads</strong><small>Resources and utilities</small></span><b>↗</b></a>\n        </section>\n\n        <section class="command-initiatives mb-24" aria-label="Featured initiatives">\n          <div class="command-section-heading"><div><p class="command-section-kicker">OS KHAN INITIATIVES</p><h2>Featured initiatives</h2></div><a href="/projects/">View all projects →</a></div>\n          <div class="command-initiative-grid">\n            <a class="command-initiative-card" href="/ai/"><span class="initiative-icon">AI</span><span class="initiative-status">IN DEVELOPMENT</span><strong>Panos AI Engine <small>(PANOS-OS)</small></strong><p>AI-powered software, intelligent automation and digital infrastructure.</p><b>Explore AI platform →</b></a>\n            <a class="command-initiative-card growth" href="/projects/#ai-growth-os"><span class="initiative-icon">↗</span><span class="initiative-status planned">PLANNED</span><strong>AI Growth OS</strong><p>Planned AI-assisted SEO, recommendations, content and business growth workflows.</p><b>Explore initiative →</b></a>\n          </div>\n        </section>\n\n        <section id="workspace" class="workspace-grid mb-24" aria-label="Workspace widgets">
           <article class="card">
             <h3>Featured</h3>
             <div id="platformFeatured"></div>
